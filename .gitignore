@@ -1,0 +1,39 @@
+## [ User Specific Files ]
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## [ Build Results ]
+[Aa]bin/
+[Aa]bj/
+/build/
+
+## [ Visual Studio / VS Code ]
+.vs/
+.vscode/
+*.swp
+*.lut
+*.vbcsproj.user
+_Chutzpah/
+
+## [ NuGet Packages ]
+*.nupkg
+# The packages folder can be filled with thousands of files
+packages/
+!packages/build/
+
+## [ Test Results ]
+TestResults/
+*.trx
+*.vstest
+
+## [ Operating System Files ]
+.DS_Store
+Thumbs.db
+
+## [ Environment / Secrets ]
+.env
+.env.local
+appsettings.Development.json
